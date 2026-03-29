@@ -1,2 +1,2 @@
 # Terminator-101
-Terminator-100, es una web para el procesamiento de texto a voz, de los modelos de lenguaje grande de uso del Terminator.
+Terminator-101, es el modelo combinado en procesamiento de texto a voz, voz a texto y voz a voz; para los modelos de lenguaje grandes de uso del [TERMINATOR](https://GitHub.com/yoqer/TERMINATOR)
